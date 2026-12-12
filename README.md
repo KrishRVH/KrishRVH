@@ -15,6 +15,4 @@ I [built the same 300-card kanban board seven ways](https://www.krvh.dev/blog/on
 
 ### Open source contributions
 
-- Fixed a bug in [mise](https://github.com/jdx/mise/pull/10647) that saved comma-separated values as an empty array.
-- Reproduced a timing bug in [Hex](https://github.com/anomalyco/hex/issues/3945) that showed a mouse click 250 ms early in an exported frame.
-- Proposed skipping layout updates in [Balatro Multiplayer](https://github.com/Balatro-Multiplayer/BalatroMultiplayerPvP/pull/691) when player counts stay the same.
+Various contributions to: [Mise](https://github.com/jdx/mise), [Omarchy](https://github.com/omacom/omarchy), [Bun](https://github.com/oven-sh/bun), [Hex](https://github.com/anomalyco/hex)
