@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Vignesh</h1>
+<h1 align="center">Hi, I'm Krish</h1>
 
 <p align="center">
   I build developer tools in Rust and Go. I write about performance on <a href="https://www.krvh.dev/">my blog</a>.
